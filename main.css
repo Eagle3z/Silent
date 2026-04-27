@@ -1,63 +1,63 @@
-/* Silent Community Styling */
-.silent-section {
-    padding: 60px 10%;
-    background: radial-gradient(circle at center, #111, #050505);
-    border-top: 1px solid #222;
+:root {
+    --black: #050505;
+    --dark-grey: #111111;
+    --metal-grey: #444444;
+    --silver: #e0e0e0;
+    --glow: rgba(224, 224, 224, 0.1);
 }
 
-.silent-container {
-    text-align: center;
-    max-width: 800px;
-    margin: 0 auto;
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; text-decoration: none; list-style: none; scroll-behavior: smooth; }
+
+body { background: var(--black); color: white; overflow-x: hidden; }
+
+.background-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at 50% 50%, #121212 0%, #050505 100%);
+    z-index: -1;
 }
 
-.glow-text {
-    font-size: 2.5rem;
-    font-weight: 900;
-    letter-spacing: 2px;
-    color: #e0e0e0;
-    text-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+/* Navbar */
+.navbar {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 8%; background: rgba(0,0,0,0.9);
+    position: fixed; width: 100%; z-index: 1000; border-bottom: 1px solid #1a1a1a;
 }
+.nav-logo { height: 40px; border-radius: 50%; filter: grayscale(1); }
+.logo-text { font-weight: 900; color: var(--silver); letter-spacing: 2px; margin-left: 10px; }
+.logo-container { display: flex; align-items: center; }
+.nav-links { display: flex; align-items: center; }
+.nav-links li { margin-left: 25px; }
+.nav-links a { color: #888; font-weight: 700; transition: 0.3s; }
+.nav-links a:hover { color: white; }
+.btn-contact { background: var(--silver); color: black !important; padding: 5px 20px; border-radius: 4px; }
 
-.status-badge {
-    background: #1a1a1a;
-    display: inline-block;
-    padding: 5px 20px;
-    border-radius: 50px;
-    font-size: 0.9rem;
-    color: #888;
-    margin-top: 10px;
-}
+/* Hero Section */
+.hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; }
+.owner-tag { border: 1px solid var(--metal-grey); padding: 4px 15px; border-radius: 50px; font-size: 0.7rem; color: #666; margin-bottom: 20px; display: inline-block; letter-spacing: 2px; }
+.main-title { font-size: 5rem; font-weight: 900; letter-spacing: 8px; margin-bottom: 10px; }
+.main-title span { color: var(--metal-grey); }
+.subtitle { color: #888; font-size: 1.3rem; margin-bottom: 40px; }
+.hero-btns a { padding: 14px 35px; border-radius: 4px; font-weight: 900; margin: 10px; display: inline-block; transition: 0.3s; }
+.btn-primary { background: var(--silver); color: black; }
+.btn-secondary { border: 1px solid var(--metal-grey); color: white; }
+.btn-primary:hover { background: white; transform: translateY(-3px); box-shadow: 0 10px 20px rgba(255,255,255,0.1); }
 
-.silent-card {
-    background: #0d0d0d;
-    padding: 30px;
-    border-radius: 15px;
-    border: 1px solid #1a1a1a;
-    margin: 30px 0;
-    line-height: 2;
-}
+/* About Section */
+.features { padding: 100px 8%; text-align: center; }
+.title-glow { font-size: 2.5rem; margin-bottom: 60px; color: var(--silver); }
+.container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
 
-.divider {
-    height: 1px;
-    background: #222;
-    width: 50px;
-    margin: 15px auto;
+.card {
+    background: var(--dark-grey); border: 1px solid #1a1a1a; border-radius: 12px;
+    padding: 50px 30px; transition: 0.4s;
 }
+.card:hover { border-color: var(--silver); transform: translateY(-10px); }
+.card h3 { margin-bottom: 20px; font-size: 1.6rem; color: var(--silver); }
+.card p { color: #666; line-height: 1.8; }
 
-.silent-btn {
-    display: inline-block;
-    padding: 15px 40px;
-    background: #fff;
-    color: #000;
-    font-weight: 900;
-    text-decoration: none;
-    border-radius: 5px;
-    transition: 0.3s ease;
-    box-shadow: 0 5px 15px rgba(255,255,255,0.05);
-}
+/* Call to Action */
+.action-call { padding: 100px 8%; text-align: center; background: #080808; border-top: 1px solid #111; }
+.action-call h2 { font-size: 2.5rem; margin-bottom: 20px; }
+.action-call p { color: #888; margin-bottom: 40px; }
 
-.silent-btn:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 10px 25px rgba(255,255,255,0.1);
-}
+footer { padding: 40px; text-align: center; color: #333; font-size: 0.8rem; border-top: 1px solid #111; }
